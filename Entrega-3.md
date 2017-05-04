@@ -1,1 +1,2 @@
-[https://docs.google.com/document/d/1lHElDmq1gzg31tveLjRRJhqwYeZxlW4T5IsTLw216cg/edit?ts=5903580b]
+###[Link de acceso al PGP](https://docs.google.com/document/d/1lHElDmq1gzg31tveLjRRJhqwYeZxlW4T5IsTLw216cg/edit?ts=5903580b)
+###[Anexo Riesgos](https://docs.google.com/document/d/1F9lDtwBT0tjxSfwdT6Z3KvrepXhhImwLgFrakUU2xlk/edit?ts=5903584b)
